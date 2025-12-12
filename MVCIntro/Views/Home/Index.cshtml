@@ -1,0 +1,16 @@
+@using MVCIntro.Models;
+@using MVCIntro.ViewModels;
+@* @model List<Student> *@
+@model HomeVM;
+
+<h2 style="color:red">Index Page</h2>
+
+
+<ul>
+  
+  <h1>Products</h1>
+  @foreach(Product product in Model.Products){
+       <li>{@product.Name}/{@product.Category}/{@product.Color}/{@product.Description}/{@product.DiscountPrice}/{@product.Price}/{@product.Image}</li>
+  }
+</ul>
+
